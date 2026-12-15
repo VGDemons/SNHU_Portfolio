@@ -1,1 +1,39 @@
 My name is Tyler Roark and im a cs student at snhu.
+
+
+# CS 255 Portfolio — DriverPass
+
+Portfolio artifacts from CS 255: System Analysis and Design.
+
+**Contents**
+- `Project One/` — Business Requirements Document
+- `Project Two/` — System Design Document (use case, activity, sequence, and class diagrams; technical requirements)
+
+---
+
+## DriverPass project summary
+
+DriverPass is a new driver-training company. The client was Liam, the owner, who worked with Ian, the IT officer. The consulting company I worked for was hired to design a cloud-hosted web application that sells three driving packages, delivers online class content and practice tests,
+and lets customers book, change, and cancel two-hour driving sessions with an assigned driver and car. The system also had to give DriverPass staff role-based control over accounts, reservations, drivers, cars, packages, and reporting, because the office ran all of it by phone and paper.
+
+## What I did particularly well
+
+The requirements section is what I'm proudest of. I turned what Liam and Ian said in the interview into numbered "the system shall" statements that are testable, and those statements fed straight into the use case, activity,
+and class diagrams instead of drifting from them. I also kept the no-double-booking rule consistent across the requirements, the activity diagram, and the class diagram, since that's the rule that keeps the business running. Finally, the Gantt chart matched the dates in the transcript rather than a schedule I invented.
+
+## What I would revise
+
+The class diagram. It names the classes and shows how they connect, but it stops there, so a developer would still have to guess at every attribute and method. If I revised it, I'd add attributes and methods to each class,
+put multiplicities on every association, and add a CRUD matrix mapping each class to the use cases that touch it, so the diagram could actually be built from.
+
+## How I interpreted the user's needs
+
+I read the transcript for what the client actually did day to day and built requirements around those moments: the secretary registering someone over the phone needed one fast form, the owner needed printable reports he could open in Excel at home,
+and Ian needed full account control so a terminated employee could be blocked. I also treated the DMV updates as a real need instead of a nice-to-have, because outdated practice questions are the exact problem the business exists to fix. It matters because the client knows the business and not the technology,
+so if the design misses how they work they won't use it, and every missed need becomes rework later.
+
+## How I approach designing software
+
+I start by getting the requirements out of the client in their own words, then turn them into actors, use cases, and requirements I can test. From there I model the flow before the structure, using activity and sequence diagrams to work out the order of steps and the failure paths,
+then a class diagram for the data. I'd carry that further in the future with a traceability matrix so every requirement points to a diagram element, plus peer review, a clickable prototype for the client to react to, and user acceptance testing before anything ships.
+Building the wrong thing quickly is the most expensive mistake available, so the goal is to find the misunderstanding on paper.
